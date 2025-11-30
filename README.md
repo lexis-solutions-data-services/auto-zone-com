@@ -7,9 +7,7 @@
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.11` |
-| **Total Runs** | 157 |
-| **Total Users** | 24 |
-| **Stats Date** | Nov 30, 2025 |
+| **Last Update** | Nov 30, 2025 |
 
 ---
 
